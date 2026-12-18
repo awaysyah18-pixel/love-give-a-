@@ -180,7 +180,7 @@ input[type=range]{width:100%;accent-color:var(--acc)}
   <div id="lyr" class="card lyr" aria-live="polite"></div>
   <input type="range" id="sk" min="0" max="100" value="0" aria-label="Posisi lagu">
   <div class="row"><span id="tm" class="mut">0:00</span><button id="pp">▶ Putar</button></div>
-  <details class="mut"><summary>Lagu atau lirik tidak muncul?</summary>
+  <details class="mut"><summary>Lagu</summary>
     <p>Taruh file di folder <code>assets/music</code> dan <code>js/lyrics.js</code> (lihat README), atau pilih langsung di sini:</p>
     <label class="btn ghost" for="fa">Pilih lagu</label><input id="fa" type="file" accept="audio/*" hidden>
     <label class="btn ghost" for="fl">Pilih lirik (.lrc)</label><input id="fl" type="file" accept=".lrc,.txt" hidden>
@@ -255,7 +255,7 @@ const CONFIG = {
   // Lirik terlalu cepat atau terlambat? Geser semuanya sekaligus (detik).
   // Contoh: 2 = lirik muncul 2 detik lebih lambat, -1.5 = 1,5 detik lebih cepat.
   lirikOffset: 0,
-  judulLagu: "Original Sound - soultiesr",
+  judulLagu: "from away",
 
   // Layar pembuka (tembak hati). {untuk} diganti nama penerima.
   pembuka: {
